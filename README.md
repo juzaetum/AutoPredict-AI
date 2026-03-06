@@ -225,14 +225,165 @@ O projeto segue a metodologia **Scrum** com sprints de 2 semanas.
 | 1 | Definir domínio do projeto | Alta | ✅ Concluído |
 | 2 | Definir empresa fictícia | Alta | ✅ Concluído |
 | 3 | Definir problema de negócio | Alta | ✅ Concluído |
-| 4 | Selecionar datasets públicos | Alta | ✅ Concluído |
-| 5 | Definir arquitetura inicial do sistema | Alta | ✅ Concluído |
-| 6 | Configurar ambiente Docker | Média | 🔄 Em progresso |
-| 7 | Criar Data Lake no MinIO | Média | 📅 Planejado |
-| 8 | Criar banco PostgreSQL para metadados | Média | 📅 Planejado |
-| 9 | Implementar pipeline de ingestão de dados | Média | 📅 Planejado |
-| 10 | Definir pipeline RAG | Média | 📅 Planejado |
+| 4 | Levantar requisitos funcionais | Alta | ✅ Concluído |
+| 5 | Levantar requisitos não funcionais | Alta | ✅ Concluído |
+| 6 | Definir papéis Scrum (PO, SM, Dev Team) | Alta | ✅ Concluído |
+| 7 | Selecionar datasets públicos | Alta | ✅ Concluído |
+| 8 | Definir arquitetura inicial do sistema | Alta | ✅ Concluído |
+| 9 | Criar repositório do projeto | Média | ✅ Concluído |
+| 10 | Criar Product Backlog inicial | Alta | ✅ Concluído |
 
+---
+
+### Sprint 2 - Infraestrutura Base 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 11 | Instalar Docker e Docker Compose | Alta | 📅 Planejado |
+| 12 | Criar docker-compose do projeto | Alta | 📅 Planejado |
+| 13 | Configurar container do MinIO | Alta | 📅 Planejado |
+| 14 | Criar buckets do Data Lake (Bronze, Silver, Gold) | Alta | 📅 Planejado |
+| 15 | Configurar PostgreSQL para metadados | Alta | 📅 Planejado |
+| 16 | Criar esquema inicial do banco | Média | 📅 Planejado |
+| 17 | Configurar Milvus (Vector Database) | Alta | 📅 Planejado |
+| 18 | Testar comunicação entre containers | Alta | 📅 Planejado |
+| 19 | Criar scripts de inicialização da infraestrutura | Média | 📅 Planejado |
+| 20 | Documentar setup do ambiente | Alta | 📅 Planejado |
+| 21 | Criar guia de instalação do projeto | Alta | 📅 Planejado |
+| 22 | Documentar arquitetura da infraestrutura | Média | 📅 Planejado |
+
+---
+
+### Sprint 3 - Ingestão de Dados 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 23 | Criar script de download dos datasets | Alta | 📅 Planejado |
+| 24 | Implementar pipeline de ingestão (Bronze) | Alta | 📅 Planejado |
+| 25 | Armazenar dados brutos no Data Lake | Alta | 📅 Planejado |
+| 26 | Implementar limpeza de dados (Silver) | Alta | 📅 Planejado |
+| 27 | Tratar valores faltantes | Média | 📅 Planejado |
+| 28 | Padronizar formato dos dados | Média | 📅 Planejado |
+| 29 | Gerar dataset processado (Gold) | Alta | 📅 Planejado |
+| 30 | Criar logs do pipeline | Média | 📅 Planejado |
+| 31 | Criar testes do pipeline de dados | Alta | 📅 Planejado |
+
+---
+
+### Sprint 4 - Pipeline RAG 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 32 | Definir arquitetura do pipeline RAG | Alta | 📅 Planejado |
+| 33 | Implementar geração de embeddings | Alta | 📅 Planejado |
+| 34 | Processar dados textuais para embeddings | Alta | 📅 Planejado |
+| 35 | Armazenar embeddings no Milvus | Alta | 📅 Planejado |
+| 36 | Implementar busca vetorial | Alta | 📅 Planejado |
+| 37 | Integrar LLM local com Ollama | Alta | 📅 Planejado |
+| 38 | Implementar pipeline de recuperação de contexto | Alta | 📅 Planejado |
+| 39 | Implementar geração de respostas | Alta | 📅 Planejado |
+| 40 | Testar recuperação de documentos | Média | 📅 Planejado |
+
+---
+
+### Sprint 5 - API REST 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 41 | Definir arquitetura da API | Alta | 📅 Planejado |
+| 42 | Criar API REST com FastAPI | Alta | 📅 Planejado |
+| 43 | Criar endpoint de consulta | Alta | 📅 Planejado |
+| 44 | Integrar API com pipeline RAG | Alta | 📅 Planejado |
+| 45 | Implementar tratamento de erros | Média | 📅 Planejado |
+| 46 | Criar logs da API | Média | 📅 Planejado |
+| 47 | Criar documentação automática (Swagger) | Média | 📅 Planejado |
+
+---
+
+### Sprint 6 - Interface Gradio 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 48 | Definir arquitetura da interface | Média | 📅 Planejado |
+| 49 | Criar interface web com Gradio | Alta | 📅 Planejado |
+| 50 | Implementar campo de consulta do usuário | Alta | 📅 Planejado |
+| 51 | Exibir respostas do modelo | Alta | 📅 Planejado |
+| 52 | Exibir documentos recuperados | Média | 📅 Planejado |
+| 53 | Integrar interface com API | Alta | 📅 Planejado |
+| 54 | Melhorar layout da interface | Baixa | 📅 Planejado |
+
+---
+
+### Sprint 7 - Testes 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 55 | Criar testes unitários | Alta | 📅 Planejado |
+| 56 | Testar pipeline de dados | Alta | 📅 Planejado |
+| 57 | Testar recuperação de documentos | Alta | 📅 Planejado |
+| 58 | Testar geração de respostas | Alta | 📅 Planejado |
+| 59 | Testar API REST | Média | 📅 Planejado |
+| 60 | Testar interface do usuário | Média | 📅 Planejado |
+| 61 | Executar testes de integração | Alta | 📅 Planejado |
+
+---
+
+### Sprint 8 - Validação do Sistema 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 62 | Definir métricas de avaliação | Alta | 📅 Planejado |
+| 63 | Avaliar qualidade das respostas | Alta | 📅 Planejado |
+| 64 | Avaliar precisão da recuperação | Alta | 📅 Planejado |
+| 65 | Realizar testes com usuários | Média | 📅 Planejado |
+| 66 | Ajustar parâmetros do modelo | Média | 📅 Planejado |
+
+---
+
+### Sprint 9 - Otimização 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 67 | Otimizar pipeline de embeddings | Média | 📅 Planejado |
+| 68 | Melhorar performance da busca vetorial | Média | 📅 Planejado |
+| 69 | Reduzir latência das respostas | Média | 📅 Planejado |
+| 70 | Otimizar uso de memória | Baixa | 📅 Planejado |
+
+---
+
+### Sprint 10 - Deploy 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 71 | Criar container final da aplicação | Alta | 📅 Planejado |
+| 72 | Configurar variáveis de ambiente | Média | 📅 Planejado |
+| 73 | Preparar ambiente de deploy | Alta | 📅 Planejado |
+| 74 | Realizar deploy da aplicação | Alta | 📅 Planejado |
+| 75 | Testar sistema em ambiente de produção | Alta | 📅 Planejado |
+
+---
+
+### Sprint 11 - Documentação Final 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 76 | Documentar arquitetura do sistema | Alta | 📅 Planejado |
+| 77 | Documentar pipeline de dados | Alta | 📅 Planejado |
+| 78 | Documentar pipeline RAG | Alta | 📅 Planejado |
+| 79 | Criar manual do usuário | Média | 📅 Planejado |
+| 80 | Criar README final do projeto | Alta | 📅 Planejado |
+
+---
+
+### Sprint 12 - Entrega 📅
+
+| ID | Item | Prioridade | Status |
+|----|------|------------|--------|
+| 81 | Preparar apresentação do projeto | Alta | 📅 Planejado |
+| 82 | Criar slides da apresentação | Alta | 📅 Planejado |
+| 83 | Gravar demonstração do sistema | Média | 📅 Planejado |
+| 84 | Revisar documentação final | Alta | 📅 Planejado |
+| 85 | Entregar projeto final | Alta | 📅 Planejado |
 ---
 
 ## 🛠️ Tecnologias
